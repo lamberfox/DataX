@@ -1,5 +1,6 @@
 package com.alibaba.datax.plugin.reader.otsreader.utils;
 
+import com.alibaba.datax.common.element.Record;
 import com.alibaba.datax.common.element.*;
 import com.alicloud.openservices.tablestore.model.PrimaryKeyColumn;
 

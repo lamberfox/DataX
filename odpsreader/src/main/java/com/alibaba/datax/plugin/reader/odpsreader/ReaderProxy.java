@@ -100,7 +100,7 @@ public class ReaderProxy {
                 recordReader = OdpsUtil.getRecordReader(downloadSession, start, count, isCompress);
             }
 
-            Record odpsRecord;
+            com.aliyun.odps.data.Record odpsRecord;
             Map<String, String> partitionMap = this
                     .parseCurrentPartitionValue();
 
@@ -240,7 +240,7 @@ public class ReaderProxy {
      * @param isPartitionColumn
      *            true means partition column and false means normal column
      * */
-    private void odpsColumnToDataXField(Record odpsRecord,
+    private void odpsColumnToDataXField(com.aliyun.odps.data.Record odpsRecord,
             com.alibaba.datax.common.element.Record dataXRecord, TypeInfo typeInfo,
             String columnNameValue, boolean isPartitionColumn) {
         

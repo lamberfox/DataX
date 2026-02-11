@@ -1,5 +1,6 @@
 package com.alibaba.datax.plugin.reader.otsreader.adaptor;
 
+import com.alibaba.datax.common.element.Record;
 import com.alibaba.datax.common.element.*;
 import com.google.gson.*;
 import org.apache.commons.codec.binary.Base64;

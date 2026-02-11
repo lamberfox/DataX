@@ -1,6 +1,7 @@
 package com.alibaba.datax.plugin.writer.mock;
 
 
+import com.alibaba.datax.common.element.Record;
 import com.alibaba.datax.common.element.*;
 import com.alibaba.datax.plugin.writer.neo4jwriter.element.PropertyType;
 import com.alibaba.fastjson2.JSON;
